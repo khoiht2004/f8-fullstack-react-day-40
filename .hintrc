@@ -1,0 +1,15 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "background-color: oklch(71.4% 0.203 305.504)"
+        ]
+      }
+    ]
+  }
+}

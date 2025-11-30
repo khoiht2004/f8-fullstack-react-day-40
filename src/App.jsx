@@ -1,7 +1,7 @@
 import DefaultLayout from "./layouts/DefaultLayout";
-import PostList from "./pages/PostList"
+import PostList from "./pages/PostsList"
 import { BrowserRouter as Router, Route, Routes } from 'react-router';
-import UserList from "./pages/UserList";
+import UserList from "./pages/UsersList";
 
 function App() {
 
